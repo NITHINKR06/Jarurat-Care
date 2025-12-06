@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Tracker Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <a href="#" class="brand">
+            <i class="fas fa-hand-holding-heart"></i> <span>Give<span style="color: #3498db">Track</span></span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#" class="active"><i class="fas fa-chart-line"></i> <span>Dashboard</span></a></li>
+            <li><a href="#"><i class="fas fa-users"></i> <span>Donors</span></a></li>
+            <li><a href="#"><i class="fas fa-bullhorn"></i> <span>Campaigns</span></a></li>
+            <li><a href="#"><i class="fas fa-file-invoice-dollar"></i> <span>Reports</span></a></li>
+            <li><a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="header">
+            <h2>Overview</h2>
+
+            <div class="user-profile">
+                <span>Welcome, Admin</span>
+                <div class="avatar">A</div>
+            </div>
+        </header>
+
+        <!-- Stats Cards -->
+        <section class="stats-grid">
+            <div class="card total-donations">
+                <div class="icon-box">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <div class="card-info">
+                    <h3>Total Donations</h3>
+                    <p>$0.00</p>
+                </div>
+            </div>
+
+            <div class="card donors">
+                <div class="icon-box">
+                    <i class="fas fa-user-friends"></i>
+                </div>
+                <div class="card-info">
+                    <h3>Total Donors</h3>
+                    <p>0</p>
+                </div>
+            </div>
+
+            <div class="card avg-donation">
+                <div class="icon-box">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+                <div class="card-info">
+                    <h3>Avg. Donation</h3>
+                    <p>$0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid for Chart & Table -->
+        <div class="dashboard-grid">
+            <!-- Left Column: Chart -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h3>Donation Trends (Last 7 Days)</h3>
+                </div>
+                <div class="chart-container">
+                    <canvas id="donationChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Right Column: Recent Transactions -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h3>Recent Donations</h3>
+                    <a href="#" style="color: var(--accent-color); text-decoration: none; font-size: 0.9rem;">View
+                        All</a>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Donor</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="donation-table-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- App Logic -->
+    <script src="app.js"></script>
+</body>
+
+</html>

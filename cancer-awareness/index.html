@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancer Awareness & Support | Together We are Stronger</title>
+    <meta name="description" content="Join us in the fight against cancer. Support, awareness, and hope for everyone affected.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <i class="fas fa-ribbon"></i> Hope<span style="color:var(--secondary-color)">Connect</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#quotes">Inspiration</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Together We Can <br>Beat Cancer</h1>
+                <p style="font-size: 1.2rem; margin-top: 1rem; color: #555;">
+                    Raising awareness, providing support, and spreading hope. You are never alone in this fight.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Get Involved</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission / About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>Our Mission</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-heartbeat" style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>Early Detection</h3>
+                    <p>Promoting regular screenings and recognizing early warning signs to save lives.</p>
+                </div>
+                <div style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-hands-helping" style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                    <h3>Support Community</h3>
+                    <p>Building a network of care for patients, survivors, and families navigating the journey.</p>
+                </div>
+                <div style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-lightbulb" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3>Education</h3>
+                    <p>Empowering everyone with the knowledge to reduce risk and make informed health decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-time Quote Section (Bonus) -->
+    <section id="quotes" class="quote-section">
+        <div class="container">
+            <h2>Daily Inspiration</h2>
+            <div class="quote-card">
+                <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--primary-color); opacity: 0.2; position: absolute; top: 20px; left: 20px;"></i>
+                <p id="quote-text" class="quote-text">Loading inspiration...</p>
+                <p id="quote-author" class="quote-author"></p>
+                <button id="new-quote-btn" class="btn">Get New Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Whether you need support, want to volunteer, or just have a question, we are here for you.</p>
+                    
+                    <div style="margin-top: 2rem;">
+                        <p><i class="fas fa-map-marker-alt" style="color: var(--primary-color); width: 25px;"></i> 123 Hope Avenue, Wellness City</p>
+                        <p><i class="fas fa-phone" style="color: var(--primary-color); width: 25px;"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope" style="color: var(--primary-color); width: 25px;"></i> support@hopeconnect.org</p>
+                    </div>
+                </div>
+                
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 HopeConnect. All rights reserved.</p>
+            <p style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.7;">Designed for Cancer Awareness</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
