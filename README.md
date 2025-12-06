@@ -14,7 +14,7 @@ To assess your technical understanding and creativity, please complete any one o
 
 **Bonus:** Add a small section that displays real-time quotes fetched from a public API.
 
-*Current Implementation:* [`cancer-awareness/`](./cancer-awareness)
+*Current Implementation:* [`cancer-awareness/`](./cancer-awareness) | **[Live Demo](https://cancerawarenesss.vercel.app/)**
 
 ## Option 2 – Dashboard Task
 **Goal:** Create a basic donation tracking dashboard using dummy data.
@@ -24,7 +24,7 @@ To assess your technical understanding and creativity, please complete any one o
 - Displays Number of donors
 - A simple table or chart showing donation trends
 
-*Current Implementation:* [`donation-dashboard/`](./donation-dashboard)
+*Current Implementation:* [`donation-dashboard/`](./donation-dashboard) | **[Live Demo](https://donationboard.vercel.app/)**
 
 ---
 

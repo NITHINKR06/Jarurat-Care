@@ -2,6 +2,8 @@
 
 A React-based dashboard application for tracking and visualizing donation data.
 
+**[Live Demo](https://donationboard.vercel.app/)**
+
 ## Tech Stack
 
 - **Framework**: React
